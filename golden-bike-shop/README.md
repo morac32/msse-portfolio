@@ -68,4 +68,4 @@ Audit findings A-01 to A-04 (status mapping, exception handling, small-screen us
 | `v1.0.pdf` | Version 1.0 baseline design package |
 | `NCM_Innovators_Week3_*`, `NCM_Innovators_Week6_*` | Earlier working deliverables: use cases, inspection and trace, team records |
 
-Presentation video: [link]
+Presentation video: https://www.canva.com/design/DAHdoD9wXSs/mYILwSL8yh8sSB4taXbhEw/edit
